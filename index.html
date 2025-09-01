@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery 3x3 Flexbox</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #1C6EA4;
+      font-family: Arial, sans-serif;
+    }
+
+     nav {
+      background-color: #333;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: white;
+      font-size: 50px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+    }
+
+    nav ul li {
+      margin-left: 50px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .gallery-section {
+      padding: 20px;
+      margin-bottom: 40px;
+
+      text-align: center;
+    }
+
+    .gallery-section h2 {
+      margin-bottom: 40px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      max-width: 1500px;
+      margin: 0 auto;
+    }
+
+    .gallery img {
+      width: 480px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex: 0 0 calc(33.33% - 10px);    
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">MyLogo</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <section class="gallery-section">
+    <h2>Image Gallery</h2>
+    <div class="gallery">
+      <img src="flexbox1.jpg">
+      <img src="flexbox2.jpg">
+      <img src="flexbox3.png">
+      <img src="flexbox4.jpg">
+      <img src="flexbox5.jpg">
+      <img src="flexbox6.jpg">
+      <img src="flexbox7.jpg">
+      <img src="flexbox8.png">
+      <img src="flexbox9.png">
+    </div>
+  </section>
+
+</body>
+</html>
